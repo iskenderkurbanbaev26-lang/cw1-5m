@@ -1,8 +1,8 @@
-import pho from '../images/Group.png';
+ import pho from '../images/Group.png';
 
 export default function Info() {
   return (
-    <section className="px-[150px] pt-[70px]">
+    <section className="px-[150px] pt-[70px] mb-[100px]">
       <div className="w-[1110px] mx-auto">
         <div className="flex justify-center items-center mb-6">
           <button aria-hidden className="mr-4 text-white">←</button>

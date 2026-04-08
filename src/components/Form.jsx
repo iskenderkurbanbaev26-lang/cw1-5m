@@ -9,7 +9,7 @@ export default function Form() {
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat',
         backgroundSize: 'cover',
-        height: '550px',
+        height: '450px',
         top: '154px',
 
       }}
@@ -22,16 +22,16 @@ export default function Form() {
   <input
     type="text"
     placeholder="Имя"
-    className="bg-transparent border border-white/30 text-white px-4 py-3 w-64"
+    className="bg-white  border border-white/30 text-black px-4 py-3 w-80"
   />
 
   <input
     type="email"
     placeholder="Email"
-    className="bg-transparent border border-white/30 text-white px-4 py-3 w-64"
+    className="bg-white border border-white/30 text-black px-4 py-3 w-80"
   />
 
-  <button className="text-[#BAE249] bg-transparent border border-[#BAE249] px-4 py-3 w-64">
+  <button className="text-[rgba(11,25,25,1)] bg-[rgba(186,226,73,1)] border border-[#BAE249] px-4 py-3 w-40">
     Отправить
   </button>
 </div>
